@@ -1,0 +1,22 @@
+mj:
+  task-store:
+    type: redis
+    timeout: 30d
+  translate-way: null
+  accounts:
+    - guild-id: 1230717733289726013
+      channel-id: 1230717733289726016
+      user-token:
+      user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 Edg/124.0.0.0
+      enable: true
+      core-size: 3
+      queue-size: 10
+      timeout-minutes: 5
+
+spring:
+  redis:
+    host: localhost
+    port: 6379
+    database: 7
+
+server.port: 26275
